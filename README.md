@@ -13,7 +13,7 @@ Every entry requires a valid code. Passes remain reusable until they expire or a
 
 ## Run locally
 
-Use Node.js 24 and PostgreSQL. Install with `npm ci`, copy `.env.example` to `.env.local`, and set `DATABASE_URL`, `BETTER_AUTH_SECRET` and `ESTATE_SETUP_KEY`. Use independent random secrets of at least 32 bytes. Run `npm run dev` and open `http://localhost:3000`.
+Use Node.js 24 and PostgreSQL. Install with `npm ci`, copy `.env.example` to `.env.local`, and set `DATABASE_URL`, `BETTER_AUTH_SECRET` and `ESTATE_SETUP_KEY`. Use independent random secrets of at least 32 bytes. Run `npm run dev` and open `http://localhost:3000/sign-in`.
 
 Enter the setup key and create the first admin account. The setup screen initializes the schema and locks after successful setup. The admin can then create individual accounts. Share each temporary password with its owner, who must replace it on first sign-in. Keep the database credentials and setup key private.
 
@@ -21,6 +21,6 @@ Enter the setup key and create the first admin account. The setup screen initial
 
 1. Create or import a Next.js project and connect a Postgres database, such as Neon through the Vercel Marketplace. Enable `DATABASE_URL` or `POSTGRES_URL` for Production.
 2. Add independent values for `BETTER_AUTH_SECRET` and `ESTATE_SETUP_KEY` in the Production environment. If using a custom domain, set `ESTATE_HOST` to its hostname.
-3. Deploy, open the production URL and create the first admin. Subsequent deployments use the same database. Set up a separate database if you want preview deployments to accept sign-in.
+3. Deploy, open `/sign-in` on the production URL and create the first admin. Subsequent deployments use the same database. Set up a separate database if you want preview deployments to accept sign-in.
 
 The earlier SQLite pitch demo used sample records. This project starts with an empty database.

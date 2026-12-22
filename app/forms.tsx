@@ -39,7 +39,7 @@ export function SignOut(){
     try{
       const response=await fetch('/api/auth/sign-out',{method:'POST'});
       if(!response.ok)throw Error();
-      window.location.assign('/');
+      window.location.assign('/sign-in');
     }catch{setMessage('Sign-out failed. Try again.');setBusy(false)}
   }}>Sign out</button>{message&&<span role="status">{message}</span>}</>;
 }

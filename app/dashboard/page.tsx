@@ -12,9 +12,9 @@ export const dynamic='force-dynamic';
 const title={resident:'Visitor access',hotel:'Hotel guest access',gate:'Gate check-in',admin:'Estate overview'};
 
 export default async function Dashboard(){
-  if(!configured()||!await setupStatus())redirect('/');
+  if(!configured()||!await setupStatus())redirect('/sign-in');
   const user=await currentUser();
-  if(!user)redirect('/');
+  if(!user)redirect('/sign-in');
   const host=user.role==='resident'||user.role==='hotel';
   const admin=user.role==='admin';
   const [visitorPasses,gateEntries,estateAccounts]=user.passwordPending?[[],[],[]]:await Promise.all([

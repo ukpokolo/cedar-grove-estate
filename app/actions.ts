@@ -49,7 +49,7 @@ export async function setup(_state: Result, form: FormData): Promise<Result> {
       return getAuth().api.createUser({body:{...person,password:firstPassword,role:'admin',data:{location:'Estate office'}}});
     });
     if (!done) return {message:'Estate setup is already complete.'};
-    revalidatePath('/');
+    revalidatePath('/sign-in');
     return {ok:true,message:'Estate setup complete. Sign in with the admin account.'};
   } catch (error) {
     return fail(error,'Setup could not be completed. Check your database configuration.');
