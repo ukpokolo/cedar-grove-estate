@@ -29,6 +29,7 @@ export default async function SignInPage(){
       available && process.env.ESTATE_SETUP_KEY?<><h2>Set up the estate</h2><p>Create the first estate admin with the setup key from your Vercel project settings.</p><Setup/></>:
       <><h2>Estate setup pending</h2><p>The estate office needs to connect the database and configure the initial setup key before accounts can sign in.</p></>}
       <div className="help"><ArrowUpRight size={15}/> Need an account? Contact the estate office.</div>
+      <div className="help"><ArrowUpRight size={15}/> <Link href="/demo">Or try the demo with sample data</Link></div>
     </div></section>
   </main>;
 }

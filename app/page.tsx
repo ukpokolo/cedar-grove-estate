@@ -24,7 +24,8 @@ export default function LandingPage() {
           <h1>A simpler way<br className="hero-break"/> to welcome <em>guests.</em></h1>
           <p>Share an expiring pass before your guest arrives. Gate staff can verify it and record entry in one place.</p>
           <div className="hero-actions">
-            <Link className="landing-link solid" href="/sign-in">Open estate portal <ArrowRight size={17}/></Link>
+            <Link className="landing-link solid" href="/demo">Try the demo <ArrowRight size={17}/></Link>
+            <Link className="landing-link tour-link" href="/sign-in">Sign in <ArrowRight size={15}/></Link>
             <a className="landing-link tour-link" href="#how-it-works">See how it works <ArrowDown size={15}/></a>
           </div>
         </div>

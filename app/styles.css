@@ -90,3 +90,10 @@ td{font-size:13px}
 @media(max-width:390px){.identity>div{display:none}.fields{grid-template-columns:1fr;gap:0}.section-head,.form-card,.ticket{padding:16px}}
 
 .welcome a.brand{color:inherit;text-decoration:none}
+
+.demo-brand{text-decoration:none}
+.demo-exit{color:inherit;font-size:13px;font-weight:650;border:1px solid #6d8275;border-radius:8px;padding:9px 13px;text-decoration:none}
+.demo-note{background:#f5eedb;color:#695328;font-size:13px;padding:8px 0}
+.demo-roles{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:22px}
+.demo-roles span{font-size:13px;color:var(--muted);margin-right:4px}
+.demo-body{padding-bottom:40px}
