@@ -1,0 +1,9 @@
+{
+  "name": "cedar-grove-estate",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"dev":"next dev","build":"next build","start":"next start","typecheck":"tsc --noEmit"},
+  "engines": {"node": "24.x"},
+  "dependencies": {"better-auth":"^1.6.0","lucide-react":"^0.577.0","next":"16.5.3","pg":"^8.16.3","react":"^19.2.0","react-dom":"^19.2.0","zod":"^4.3.0"},
+  "devDependencies": {"@types/node":"^24.0.0","@types/pg":"^8.15.0","@types/react":"^19.2.0","@types/react-dom":"^19.2.0","typescript":"^5.9.0"}
+}
